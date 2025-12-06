@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Hi, I'm Huma</h1>
+        <p>Web Developer | Designer</p>
+    </header>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project">
+            <h3>Personal portfolio website1</h3>
+            <p>created a personal portfolio website using html, css and javascript to show case my1</p>
+        </div>
+        <div class="project">
+            <h3>To-Do list app 2</h3>
+            <p>developed a simple To-Do list app using javascript where user can add and edit 2</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>adobe photoshop</li>
+            <li>adobe illustrator</li>
+            <li>figma</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: humii@example.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Humii</p>
+    </footer>
+</body>
+</html>
